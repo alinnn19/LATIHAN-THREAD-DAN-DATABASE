@@ -36,13 +36,13 @@ CREATE TABLE IF NOT EXISTS log_aktivitas (
 ## Screenshot
 
 ### Tambah data
-![Tambah](TambahPasien.png)
-![Tambah](HasilTambahPasien.png)
+![Tambah](Screenshot/TambahPasien.png)
+![Tambah](Screenshot/HasilTambahPasien.png)
 
 ### Ubah data
-![Ubah](UbahUmur.png)
-![Ubah](HasilUbahUmur.png)
+![Ubah](Screenshot/UbahUmur.png)
+![Ubah](Screenshot/HasilUbahUmur.png)
 
 ### Hapus data
-![Hapus](HapusPasien.png)
-![Hapus](HasilHapusPasien.png)
+![Hapus](Screenshot/HapusPasien.png)
+![Hapus](Screenshot/HasilHapusPasien.png)
